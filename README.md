@@ -115,9 +115,11 @@
   <img src="https://github.com/Cryptofonts/cryptoicons/blob/master/assets/uma.svg" width="50px"/>
   <img src="https://github.com/Cryptofonts/cryptoicons/blob/master/assets/torn.svg" width="50px"/>
   <img src="https://github.com/Cryptofonts/cryptoicons/blob/master/assets/tnc.svg" width="50px"/>
+  <img src="https://static.worldlibertyfinancial.com/assets/brand/wlfi.svg" width="50px"/>
   <img src="https://github.com/Cryptofonts/cryptoicons/blob/master/assets/titan.svg" width="50px"/>
   <img src="https://github.com/Cryptofonts/cryptoicons/blob/master/assets/spank.svg" width="50px"/>
   <img src="https://github.com/Cryptofonts/cryptoicons/blob/master/assets/doge.svg" width="50px"/>
+  <img src="https://static.worldlibertyfinancial.com/assets/brand/usd1.svg" width="50px"/>
   <img src="https://github.com/Cryptofonts/cryptoicons/blob/master/assets/frm.svg" width="50px"/>
   <img src="https://github.com/Cryptofonts/cryptoicons/blob/master/assets/shib.svg" width="50px"/>
   <img src="https://nypost.com/wp-content/uploads/sites/2/2025/01/home-https-truthsocial-com-realdonaldtrump-96908899_14ba0e.jpg?quality=75&strip=all&w=660" width="50px"/>
